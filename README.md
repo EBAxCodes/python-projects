@@ -85,7 +85,7 @@ This project demonstrates clear Python structure,clean input handling and practi
    > Pushing to GitHub
 
 🌍 Future Improvements
- • Add separate categories(Snacks,Drinks,Meals)
+ • Improve separated categories(Snacks,Drinks,Meals)
  • Add automated discount system
  • Save receipts to a text or PDF file
  • Add GUI versions (Tkinter or PyQt)
@@ -94,3 +94,4 @@ This project demonstrates clear Python structure,clean input handling and practi
 
  📃 License 
  This project is released under the MIT License, allowing free use, modification and distribution.    
+
